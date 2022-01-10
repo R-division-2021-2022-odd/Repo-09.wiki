@@ -230,7 +230,7 @@ https://content.instructables.com/ORIG/F4K/XVL7/K4K1OQQR/F4KXVL7K4K1OQQR.png?aut
 |4|Quad encoder|Measure speed of direction of rotating shaft|
 
 ### IMAGES
-![Machine](https://d1kvkzjpuym02z.cloudfront.net/5ff49ac8d55ba709a2ade77d.jpg?Expires=2083143317&Signature=aFbK3jDL-3dWZ2QSdme3EWogHfTQznHzcaX6ttPDthAgccfGuQcNDjUhuh~3zoVxfYFVworgQlyDCWFZzfeSoIF3y7S~mS3-FPrH4pQmgISZ5JUwOZo2sVhvRb27EXrRcS~I9V5yjD~Oq5YpaRY-0CQHJ6XtELutRFtYoxnuaeI_&Key-Pair-Id=APKAJXYWFXCDTRLR3EFA)
+![marble](https://s3-eu-west-1.amazonaws.com/s4.thingpic.com/images/KM/rz3fREZXYYbmip4hcSnHZL76.jpeg)
 ### REFERENCES
 https://www.bulbapp.com/u/marble-sorter-project-engineering-2-semester-1
 
