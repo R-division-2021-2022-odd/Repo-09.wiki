@@ -203,4 +203,29 @@ https://www.engineersgarage.com/diy-coin-sorting-and-counter/
 https://content.instructables.com/ORIG/F4K/XVL7/K4K1OQQR/F4KXVL7K4K1OQQR.png?auto=webp&frame=1&width=1024&fit=bounds&md=6eba5a9f170d0d1118b136df3ba2296f
 
 
+## 6. Marble Sorter 
+
+### MATERIALS REQUIRED
+1. Potentiometer 
+
+1. Light Sensor 
+
+1. Line Follower
+
+1. Quad Encoder 
+
+1. Sonar
+1. 4 screws M4 x 60
+1.  6 wood screws 2 x 8 mm
+1.  Screw M3 x 10
+1. Steel sheet
+1. colored marbles
+
+### MECHANISM
+|S.NO|COMPONENTS|MECHANISM|
+|----|----------|---------|
+|1|Potentiometer|to control current|
+|2|Servo motor|to control shaft position|
+|3|Arduino board|scanning and colour recognition|
+|4|Radial bearing|To support radial load|
 
