@@ -1,4 +1,4 @@
-# Information gathered.
+# PRESENTING THE GATHERED INFORMATION...
 
 ## 1. OPTICAL SCREW SORTING MACHINE.
 
@@ -160,7 +160,7 @@ https://www.engineersgarage.com/diy-coin-sorting-and-counter/
 
 1.  125mm Upvc Pipe - 1pcs (1m Length)
 
-1.  8mm Ss shaft for Motor - 1pcs (2m Length)
+1.  8mm Ss shaft for Motor - 1pcs (2m Long)
 
 1.  Servo Motor coupler - 2pcs
 
@@ -171,7 +171,7 @@ https://www.engineersgarage.com/diy-coin-sorting-and-counter/
 
 1.  One Prototyping Board
 
-1.  Soldering material + equipments
+1.  Soldering material + equipment
 
 1.  Wires, jump wires
 
@@ -219,13 +219,46 @@ https://content.instructables.com/ORIG/F4K/XVL7/K4K1OQQR/F4KXVL7K4K1OQQR.png?aut
 1.  6 wood screws 2 x 8 mm
 1.  Screw M3 x 10
 1. Steel sheet
-1. colored marbles
+1. coloured marbles
 
 ### MECHANISM
 |S.NO|COMPONENTS|MECHANISM|
 |----|----------|---------|
-|1|Potentiometer|to control current|
-|2|Servo motor|to control shaft position|
-|3|Arduino board|scanning and colour recognition|
-|4|Radial bearing|To support radial load|
+|1|Potentiometer|to measure potential difference|
+|2|light sensor|to receive light from the target|
+|3|line follower|detects lines or nearby objects|
+|4|Quad encoder|Measure speed of direction of rotating shaft|
 
+### IMAGES
+![Machine](https://d1kvkzjpuym02z.cloudfront.net/5ff49ac8d55ba709a2ade77d.jpg?Expires=2083143317&Signature=aFbK3jDL-3dWZ2QSdme3EWogHfTQznHzcaX6ttPDthAgccfGuQcNDjUhuh~3zoVxfYFVworgQlyDCWFZzfeSoIF3y7S~mS3-FPrH4pQmgISZ5JUwOZo2sVhvRb27EXrRcS~I9V5yjD~Oq5YpaRY-0CQHJ6XtELutRFtYoxnuaeI_&Key-Pair-Id=APKAJXYWFXCDTRLR3EFA)
+### REFERENCES
+https://www.bulbapp.com/u/marble-sorter-project-engineering-2-semester-1
+
+## 7. PLC Based Product Sorting Machine
+
+### MATERIALS REQUIRED
+1. Conveyor Belt 
+1. DC Motor 
+1. Pneumatic Actuator 
+1. Pneumatic Pipes
+1.  Pneumatic Fittings
+1.  Pneumatic Valves 
+1. AB PLC Color Sensor Brackets 
+1.  Mounts Supporting Frame Joints 
+1. Fixtures Couplings Screws 
+1. Bolts PLC Programming 
+1. Ladder Logic
+1. Block Diagram
+
+### MECHANISM
+
+|S.NO|COMPONENTS|MECHANISM|
+|----|----------|---------|
+|1|Conveyer belt|used to carry materials|
+|2|dc motor|to provide torque|
+
+### IMAGES
+![SEFES](https://img.search.brave.com/HkCeYi5sI7uDup7acxY1yGGU50zDt481HFTdCFjS1P8/fit/632/225/ce/1/aHR0cHM6Ly90c2U0/Lm1tLmJpbmcubmV0/L3RoP2lkPU9JUC5l/Zl9KeFVRdmJGMFJG/cUtpS0o4RDVnSGFG/aiZwaWQ9QXBp)
+
+### REFERENCES
+https://nevonprojects.com/plc-based-product-sorting-machine/
