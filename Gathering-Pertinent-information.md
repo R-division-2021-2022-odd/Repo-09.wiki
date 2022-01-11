@@ -8,10 +8,10 @@
 1. White translucent plastic 4mm (500 x 250 mm)
 1. Computer (I am trying to move to raspberry pi)
 1. Webcam (Logitech HD T20p, anyone should work)
-1. Arduino with 4 PWM output / analogWrite (three servos and the electromagnet coil) (I use the ProTrinket 5V)
+1. Arduino with 4 PWM output / analog Write (three servos and the electromagnet coil) 
 1. Prototyping board
 1. Electronic wire (2m)
-1. Switching transistor (any transistor that can drive a 2W coil) (I have S8050)
+1. Switching transistor (any transistor that can drive a 2W coil) 
 1. Diode (Schottky is better)
 1. 2 resistors (100Ω, 330Ω)
 1. Power supply 5V, 2A
@@ -21,7 +21,7 @@
 1. 4 metallic corner with screws (optional)
 1. Wooden rod (30 x 20 x 2400)
 1. Hot glue
-1. Enamelled copper wire (0.2, 0.3 mm diameter, 5m)(old transformer?)
+1. Enamelled copper wire (0.2, 0.3 mm diameter, 5m)
 1. Soft iron (16 x 25 x4 mm)
 1. 3 light bulbs with socket
 1. Connector strip (230V, 6 elements)
@@ -272,6 +272,7 @@ https://nevonprojects.com/plc-based-product-sorting-machine
 1. ON/OFF Switch
 1. potentiometer
 1. 8mm shaft holder 
+1. Nuts
 
 ### MECHANISM
 
