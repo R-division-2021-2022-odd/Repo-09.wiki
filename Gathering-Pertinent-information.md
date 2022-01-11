@@ -261,4 +261,27 @@ https://www.bulbapp.com/u/marble-sorter-project-engineering-2-semester-1
 ![SEFES](https://img.search.brave.com/HkCeYi5sI7uDup7acxY1yGGU50zDt481HFTdCFjS1P8/fit/632/225/ce/1/aHR0cHM6Ly90c2U0/Lm1tLmJpbmcubmV0/L3RoP2lkPU9JUC5l/Zl9KeFVRdmJGMFJG/cUtpS0o4RDVnSGFG/aiZwaWQ9QXBp)
 
 ### REFERENCES
-https://nevonprojects.com/plc-based-product-sorting-machine/
+https://nevonprojects.com/plc-based-product-sorting-machine
+
+## 8.Nut Sorting Machine
+
+### MATERIALS REQUIRED
+1. BO DC motor
+1. DC motor speed control board
+1. 12mm wood
+1. ON/OFF Switch
+1. potentiometer
+1. 8mm shaft holder 
+
+### MECHANISM
+
+|S.NO|COMPONENTS|MECHANISM|
+|----|----------|---------|
+|1|dc motor|to provide torque|
+|2|potentiometer|to adjust the flow of current|
+
+### IMAGE
+![NSM](https://i.ytimg.com/vi/8R0kYoGLE1c/maxresdefault.jpg)
+
+### REFERNCES
+https://youtu.be/8R0kYoGLE1c
