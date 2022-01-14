@@ -31,6 +31,8 @@ Carpenter while doing his chores usually gets piled up with different sizes of s
 |3|Machine should be portable|
 |4|Machine should be light weight|
 |5|Machine should be user friendly|
+|6|Machine should have child safety|
+|7|Machine should have backup battery|
 
 ### Problem definition version 1.1:
 
@@ -70,7 +72,7 @@ Design a semi-automatic, light weighted screw-nut sorting machine; which is able
 
 Design a semi-automatic, light weighted screw-nut sorting machine; which is able to do accurate screw sorter, it should be portable and user-friendly. 
 Machine must not exceed the volume of 8 cubic feet, should be able to sort 10-15 screws within 30-60 seconds, budget to build should be within Rs.5000. 
-Machine should indicate the user after sorting process is completed and should detect damaged materials, should have child safety and should have a backup power supply. Machine durability be at least a year.
+Machine should indicate the user after sorting process is completed and should detect damaged materials, machine arm motion to pick and place sorted materials in respective container.
  
  
     
