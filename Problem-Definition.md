@@ -56,13 +56,15 @@ Design a semi-automatic, light weighted screw-nut sorting machine; which is able
 
 |Sl.no| Functions|
 |-----|-----------|
-|1| Sorting screws and nuts|
-|2| Should sort screws accurately|
-|3| Indicate that process has been completed to the user|
-|4| Machine should be able to detect damaged materials| 
-|5| Machine should have child safety|
-|6| Machine should have backup battery as a secondary source of power supply|
-|7| Machine should be durable enough to last for at least a year|
+|1| Detect the materials|
+|2| Sorting the materials|
+|3| accurate sorting|
+|3| Indicate process completion |
+|5| detect damaged materials| 
+|6| pick the material|
+|7| After sorting materials, put them in respective boxes |
+|8| Locomotion of arm|
+
 
 ### Problem definition version 1.3:
 
