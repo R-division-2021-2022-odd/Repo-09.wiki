@@ -38,7 +38,7 @@ Design a semi-automatic, light weighted screw-nut sorting machine; which is able
 
 ## Identifying Constraints
 
-|Sl.no| Objectives|
+|Sl.no| Constraints|
 |-----|-----------|
 |1|Machine should be less weighted|
 |2|Dimensions 8 cubic ft.|
@@ -54,7 +54,7 @@ Design a semi-automatic, light weighted screw-nut sorting machine; which is able
 
 ## Establish Functions
 
-|Sl.no| Objectives|
+|Sl.no| Functions|
 |-----|-----------|
 |1| Sorting screws and nuts|
 |2| Should sort screws accurately|
