@@ -1,6 +1,6 @@
-# Need Statement
+# Need Statement :
 
-Carpenter while doing his chores usually gets piled up with different sizes of screws, nuts. Because of his increased number of chores, he needs a sorting machine to sort them quickly and easily.
+### Carpenter while doing his chores usually gets piled up with different sizes of screws, nuts. Because of his increased number of chores, he needs a sorting machine to sort them quickly and easily.
   
 ## 1.1 Question and Answer
 
@@ -36,7 +36,7 @@ Carpenter while doing his chores usually gets piled up with different sizes of s
 
 ### Problem definition version 1.1:
 
-_Design a semi-automatic, light weighted screw-nut sorting machine; which is able to do accurate screw sorter, it should be portable and user-friendly._
+**_Design a semi-automatic, light weighted screw-nut sorting machine; which is able to do accurate screw sorter, it should be portable and user-friendly._**
 
 ## Identifying Constraints
 
@@ -52,7 +52,7 @@ _Design a semi-automatic, light weighted screw-nut sorting machine; which is abl
 
 ### Problem definition version 1.2:
 
-_Design a semi-automatic, light weighted screw-nut sorting machine; which is able to do accurate screw sorter, it should be portable and user-friendly. Machine must not exceed the volume of 8 cubic feet, should be able to sort 10-15 screws within 30-60 seconds, budget to build should be within Rs.5000. _
+**_Design a semi-automatic, light weighted screw-nut sorting machine; which is able to do accurate screw sorter, it should be portable and user-friendly. Machine must not exceed the volume of 8 cubic feet, should be able to sort 10-15 screws within 30-60 seconds, budget to build should be within Rs.5000._**
 
 ## Establish Functions
 
@@ -69,9 +69,8 @@ _Design a semi-automatic, light weighted screw-nut sorting machine; which is abl
 
 ### Problem definition version 1.3:
 
-_Design a semi-automatic, light-weighted screw-nut sorting machine; which is able to do accurate screw sorter. The machine should indicate the user after the sorting process is completed and should detect damaged materials, machine arm motion to pick and place sorted materials in the respective container._
+**_Design a semi-automatic, light-weighted screw-nut sorting machine; which is able to do accurate screw sorter. The machine should indicate the user after the sorting process is completed and should detect damaged materials, machine arm motion to pick and place sorted materials in the respective container._**
  
 ### Problem definition version 1.4: 
 
-Design a semi-automatic, light-weighted screw-nut sorting machine, which is able to accurately sort screws of different sizes, it should be portable and user-friendly. The machine must not exceed the volume of 8 cubic feet, should be able to sort 10-15 screws within 30-60 seconds, the budget should be within Rs.5000. 
-The machine should indicate the user after the sorting process is completed and should detect damaged materials, machine arm motion should be flexible enough to pick and place sorted materials in their respective container.    
+**_Design a semi-automatic, light-weighted screw-nut sorting machine, which is able to accurately sort screws of different sizes, it should be portable and user-friendly. The machine must not exceed the volume of 8 cubic feet, should be able to sort 10-15 screws within 30-60 seconds, the budget should be within Rs.5000.The machine should indicate the user after the sorting process is completed and should detect damaged materials, machine arm motion should be flexible enough to pick and place sorted materials in their respective container_**. 
