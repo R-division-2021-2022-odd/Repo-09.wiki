@@ -10,4 +10,8 @@
 |4| Detect damaged materials| 
 |5| Pick the material|
 |6| After sorting materials, put them in respective boxes |
-|7| Locomotion of arm|
+|7| Actuator controls|
+
+# 2.2 Function Tree 
+
+![](https://im5.ezgif.com/tmp/ezgif-5-61e9229a13.png)
