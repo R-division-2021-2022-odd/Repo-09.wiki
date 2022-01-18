@@ -36,7 +36,7 @@ Carpenter while doing his chores usually gets piled up with different sizes of s
 
 ### Problem definition version 1.1:
 
-Design a semi-automatic, light weighted screw-nut sorting machine; which is able to do accurate screw sorter, it should be portable and user-friendly.
+_Design a semi-automatic, light weighted screw-nut sorting machine; which is able to do accurate screw sorter, it should be portable and user-friendly._
 
 ## Identifying Constraints
 
@@ -52,7 +52,7 @@ Design a semi-automatic, light weighted screw-nut sorting machine; which is able
 
 ### Problem definition version 1.2:
 
-Design a semi-automatic, light weighted screw-nut sorting machine; which is able to do accurate screw sorter, it should be portable and user-friendly. Machine must not exceed the volume of 8 cubic feet, should be able to sort 10-15 screws within 30-60 seconds, budget to build should be within Rs.5000. 
+_Design a semi-automatic, light weighted screw-nut sorting machine; which is able to do accurate screw sorter, it should be portable and user-friendly. Machine must not exceed the volume of 8 cubic feet, should be able to sort 10-15 screws within 30-60 seconds, budget to build should be within Rs.5000. _
 
 ## Establish Functions
 
@@ -69,7 +69,7 @@ Design a semi-automatic, light weighted screw-nut sorting machine; which is able
 
 ### Problem definition version 1.3:
 
-Design a semi-automatic, light-weighted screw-nut sorting machine; which is able to do accurate screw sorter. The machine should indicate the user after the sorting process is completed and should detect damaged materials, machine arm motion to pick and place sorted materials in the respective container.
+_Design a semi-automatic, light-weighted screw-nut sorting machine; which is able to do accurate screw sorter. The machine should indicate the user after the sorting process is completed and should detect damaged materials, machine arm motion to pick and place sorted materials in the respective container._
  
 ### Problem definition version 1.4: 
 
