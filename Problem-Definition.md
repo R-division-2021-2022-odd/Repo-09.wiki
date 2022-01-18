@@ -60,19 +60,18 @@ Design a semi-automatic, light weighted screw-nut sorting machine; which is able
 |-----|-----------|
 |1| Detect the materials|
 |2| Sorting the materials|
-|3| accurate sorting|
 |3| Indicate process completion |
-|5| detect damaged materials| 
-|6| pick the material|
-|7| After sorting materials, put them in respective boxes |
-|8| Locomotion of arm|
+|4| detect damaged materials| 
+|5| pick the material|
+|6| After sorting materials, put them in respective boxes |
+|7| Actuator controls|
 
 
 ### Problem definition version 1.3:
 
-Design a semi-automatic, light weighted screw-nut sorting machine; which is able to do accurate screw sorter, it should be portable and user-friendly. 
-Machine must not exceed the volume of 8 cubic feet, should be able to sort 10-15 screws within 30-60 seconds, budget to build should be within Rs.5000. 
-Machine should indicate the user after sorting process is completed and should detect damaged materials, machine arm motion to pick and place sorted materials in respective container.
+Design a semi-automatic, light weighted screw-nut sorting machine; which is able to do accurate screw sorter. Machine should indicate the user after sorting process is completed and should detect damaged materials, machine arm motion to pick and place sorted materials in respective container.
  
- 
-    
+### Problem definition version 1.4: 
+
+Design a semi-automatic, light weighted screw-nut sorting machine; which is able to do accurate screw sorter, it should be portable and user-friendly. Machine must not exceed the volume of 8 cubic feet, should be able to sort 10-15 screws within 30-60 seconds, budget to build should be within Rs.5000. 
+Machine should indicate the user after sorting process is completed and should detect damaged materials, machine arm motion to pick and place sorted materials in respective container.    
