@@ -1,14 +1,14 @@
 # Need Statement
 
-Carpenter while doing his chores usually gets piled up with different sizes of screws, nuts. Because of his increased number of chores ,he needs a sorting machine to sort them quickly and easily.
+Carpenter while doing his chores usually gets piled up with different sizes of screws, nuts. Because of his increased number of chores, he needs a sorting machine to sort them quickly and easily.
   
 ## 1.1 Question and Answer
 
 |Sl.no |Question |Answer |Objective/Constraint/Function |
 |------|---------|-------|------------------------------|
-|1|What of materials should the machine sort? |The Machine should sort screw, nuts| Objective|
+|1|What materials should the machine sort? |The Machine should sort screw, nuts| Objective|
 |2|How much machine can cost ?| Approximately within Rs5000 |Constraint|
-|3|What should be the Size of Machine?| Dimensions: 2ftx2ftx2ft|Constraint|
+|3|What should be the size of the Machine?| Dimensions: 2ftx2ftx2ft|Constraint|
 |4|Machine should be fixed or portable?| Machine should be portable| Objective| 
 |5|Should the machine be user friendly?| Yes| Objective|
 |6|Should the machine be automatic or manual?| Machine should be semiautomatic| Objective|
