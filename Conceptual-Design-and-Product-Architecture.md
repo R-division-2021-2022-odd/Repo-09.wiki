@@ -13,8 +13,8 @@
 |7| Actuator controls|
 
 # 2.2 Function Tree 
+![ft drawio](https://user-images.githubusercontent.com/97246888/150157331-afb86c69-51b4-47e8-994c-c8438de67fc5.png)
 
-![](https://im5.ezgif.com/tmp/ezgif-5-61e9229a13.png)
 
 # 2.3 Morphological Chart
 
