@@ -36,6 +36,9 @@
 ## 2.4.3 Concept 3
 ![IMG-20220119-WA0016](https://user-images.githubusercontent.com/97235199/150154272-d7328b92-14a9-4e4d-bb4e-2bf6e3c2417e.jpg)
 
+## 2.4.4 Concept 4
+![f](<a href="https://ibb.co/6v7gfRr"><img src="https://i.ibb.co/z8TG0hQ/Screenshot-20220119-203942.jpg" alt="Screenshot-20220119-203942" border="0"></a>)
+
 
 
 
