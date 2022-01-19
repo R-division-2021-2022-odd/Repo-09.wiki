@@ -28,7 +28,7 @@
 
 ## 2.4.1 Concept 1
 
-![Optical Screw Sorter](https://imgur.com/PZpe5Fw)
+
 
 
 
