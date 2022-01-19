@@ -30,8 +30,12 @@
 
 ![Optical Screw Sorter_1](https://user-images.githubusercontent.com/97235199/150150309-31d1283a-913a-4b3b-9975-9eb3be1a38bf.jpg)
 
-## ## 2.4.2 Concept 2
+## 2.4.2 Concept 2
 ![IMG_20220119_200343](https://user-images.githubusercontent.com/97250438/150153223-5d25e620-55b1-41a3-b172-5ded488ca55e.jpg)
+
+## 2.4.3 Concept 3
+![IMG-20220119-WA0016](https://user-images.githubusercontent.com/97235199/150154272-d7328b92-14a9-4e4d-bb4e-2bf6e3c2417e.jpg)
+
 
 
 
