@@ -28,6 +28,9 @@
 
 ## 2.4.1 Concept 1
 
+![Optical Screw Sorter_1](https://user-images.githubusercontent.com/97235199/150150309-31d1283a-913a-4b3b-9975-9eb3be1a38bf.jpg)
+
+
 
 
 
