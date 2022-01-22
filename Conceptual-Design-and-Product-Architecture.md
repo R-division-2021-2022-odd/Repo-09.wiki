@@ -47,7 +47,7 @@
                 Fig 5. Conceptual Design 3
 
 ## 2.4.4 Concept 4
-![f](<a href="https://ibb.co/6v7gfRr"><img src="https://i.ibb.co/z8TG0hQ/Screenshot-20220119-203942.jpg" alt="Screenshot-20220119-203942" border="0"></a>)
+<a href="https://ibb.co/6v7gfRr"><img src="https://i.ibb.co/z8TG0hQ/Screenshot-20220119-203942.jpg" alt="Screenshot-20220119-203942" border="0"></a>
 
                 Fig 6. Conceptual Design 4
 
