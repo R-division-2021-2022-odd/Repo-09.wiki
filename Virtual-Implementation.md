@@ -1,7 +1,13 @@
 # 1] 3-D Modelling
 ## 1.1 Detection System 
+![worktable](https://user-images.githubusercontent.com/97235199/155261649-aa292061-f783-420a-a4e2-8d4d3fb7ede7.jpeg)
+
 ## 1.2 Indication System
+![led](https://user-images.githubusercontent.com/97235199/155262803-9b97c979-418c-4e0b-a72c-39c96ffabc8d.jpg)
+
 ## 1.3 Movement System
+![arm](https://user-images.githubusercontent.com/97235199/155261691-09761759-ebe4-47b9-8671-f18fe6a28acc.jpeg)
+
 # 2] Flow Charts
 ## 2.1 Detection System 
 ![Detection flowchart](https://user-images.githubusercontent.com/97235199/155247959-0d97f9fc-8933-4186-9e7c-43796d4f44a0.jpeg)
