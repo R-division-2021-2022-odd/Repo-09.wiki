@@ -4,6 +4,8 @@
 ## 1.3 Movement System
 # 2] Flow Charts
 ## 2.1 Detection System 
+![Detection flowchart](https://user-images.githubusercontent.com/97235199/155247959-0d97f9fc-8933-4186-9e7c-43796d4f44a0.jpeg)
+
 ## 2.2 Indication System
 ![Flowchart](https://user-images.githubusercontent.com/97235199/155205134-785b41b2-c2dd-49b0-802f-13ac24d96692.png)
 ## 2.3 Movement System
@@ -11,7 +13,11 @@
 
 # 3] Circuit Diagrams
 ## 3.1 Detection System 
+![Gouri circuit diagram](https://user-images.githubusercontent.com/97235199/155247930-76d9f842-a8e7-4db6-8535-a74b06729b27.jpeg)
+
 ## 3.2 Indication System
+![My circuit diagram](https://user-images.githubusercontent.com/97235199/155247900-dbf523e1-66ea-4ec4-94c5-77c472bc967e.jpeg)
+
 ## 3.3 Movement System
 ![Ani Circuit Diagram](https://user-images.githubusercontent.com/97235199/155205290-29ac56f9-8744-4432-82ab-96b935d8fcd7.jpeg)
 
