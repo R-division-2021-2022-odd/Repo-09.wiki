@@ -1,5 +1,5 @@
 # 1] 3-D Modelling
-## 1.1 Detection System 
+## 1.1 Detection System (Casing)
 ![worktable](https://user-images.githubusercontent.com/97235199/155261649-aa292061-f783-420a-a4e2-8d4d3fb7ede7.jpeg)
 
 ## 1.2 Indication System
