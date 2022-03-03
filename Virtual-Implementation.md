@@ -22,7 +22,7 @@
 ![Gouri circuit diagram](https://user-images.githubusercontent.com/97235199/155247930-76d9f842-a8e7-4db6-8535-a74b06729b27.jpeg)
 
 ## 3.2 Indication System
-![My circuit diagram](https://user-images.githubusercontent.com/97235199/155247900-dbf523e1-66ea-4ec4-94c5-77c472bc967e.jpeg)
+![my circuit diagram](https://user-images.githubusercontent.com/97235199/156509171-6edd5a4b-b330-48dc-8239-207d1441cb89.jpeg)
 
 ## 3.3 Movement System
 ![Ani Circuit Diagram](https://user-images.githubusercontent.com/97235199/155205290-29ac56f9-8744-4432-82ab-96b935d8fcd7.jpeg)
